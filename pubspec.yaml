@@ -1,0 +1,32 @@
+name: zapastock
+description: ZapaStock - tienda y reventa de zapatillas (Flutter + Firebase + GPS).
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Firebase (versiones del Flutter BoM 5.1.0)
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  cloud_firestore: ^7.1.0
+  # Estado y datos locales
+  provider: ^6.1.2
+  shared_preferences: ^2.5.0
+  # GPS, mapas y direcciones
+  geolocator: ^14.0.0
+  geocoding: ^4.0.0
+  google_maps_flutter: ^2.12.0
+  # Fotos de la reventa y enlaces (WhatsApp, correo, rutas)
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
